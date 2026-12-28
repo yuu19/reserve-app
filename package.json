@@ -21,8 +21,8 @@
     "deploy:workers": "pnpm deploy:backend && pnpm deploy:web && pnpm deploy:docs"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.2",
-    "eslint": "^9.39.2",
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.1.8",
     "globals": "^17.3.0",
     "prettier": "^3.8.1",
